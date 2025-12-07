@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="file.js"></script>
+
+    <style>
+        body{
+            background:#a8e6a1;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1{
+            font-family: 'Trebuchet MS', sans-serif;
+            color: #145214;
+        }
+
+        
+        .con{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px;
+            width: 330px;
+            background-color: white;
+            border-radius: 20px;
+           
+            margin-top: 30px;
+           
+        }
+
+        
+        
+        .text, .text2{
+            width: 90%;
+            padding: 10px;
+            margin: 12px 0;
+            border-radius: 10px;
+            border: 2px solid #7bc47f;
+            
+            font-size: 15px;
+        }
+
+        
+        
+        
+
+        .fle{
+            display: inline-block;
+            background-color: green;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 10px;
+            
+            margin-top: 8px;
+            font-size: 15px;
+        }
+        .file{
+            padding:50px;
+
+        }
+
+       
+        #submit{
+            margin: 15px;
+            background-color: #0b8e19;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 12px;
+            font-size: 18px;
+            
+            
+        }
+
+        #submit:hover{
+            background-color: #066d13;
+        }
+
+       
+        .steps{
+            background-color: white;
+            padding: 20px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 900px;
+            margin: 20px auto;
+            position:relative;
+         
+           
+            font-size: 17px;
+        }
+
+       
+        .img{
+            margin-left:5px;
+        }
+
+        .im{
+            float: right;
+            width: 370px;
+            height: 280px;
+            margin-left: 20px;
+            border-radius: 15px;
+           position:absolute;
+           right:187px;
+           z-index:1;
+           top:182px;
+           
+        }
+
+        p{
+            font-family: Verdana, sans-serif;
+            color: #003300;
+        }
+
+        #output{
+            color: green;
+            text-align: center;
+            font-size: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 id="point" align="right">GET POINTS - 10</h1>
+    <h1>REUSE, RECYCLE - OLD CLOTHES DONATION</h1>
+
+    <div class="img">
+        <img class="im" src="https://images.unsplash.com/photo-1641159683194-4e6febbd86cf?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+    </div>
+
+    <div class="steps">
+        <p><b>Step 1:</b> Collect your old, usable clothes.</p>
+        <p><b>Step 2:</b> Donate to a needy person or trusted organization.</p>
+        <p><b>Step 3:</b> Click a clear photo of the donation.</p>
+        <p><b>Step 4:</b> Open our website.</p>
+        <p><b>Step 5:</b> Click the “Upload” button.</p>
+        <p><b>Step 6:</b> Enter your basic details.</p>
+        <p><b>Step 7:</b> Submit your post.</p>
+    </div>
+
+    <center>
+        <div class="con">
+
+            <input id="text" class="text" type="text" placeholder="Your name" required><br>
+            <input id="action" class="text2" type="text" placeholder="My pledge" required><br>
+
+            <label class="fle" for="file">Upload Photo</label>
+            <input id="file" class="file" type="file"><br>
+
+            <button id="submit" onclick="validate()">Submit</button>
+
+            <h1 id="output"></h1>
+        </div>
+    </center>
+
+</body>
+</html>
